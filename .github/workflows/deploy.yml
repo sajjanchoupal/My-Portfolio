@@ -23,7 +23,7 @@ jobs:
 
     defaults:
       run:
-        working-directory: updated-portfolio
+        working-directory: My-Portfolio
 
     steps:
       - name: Checkout Repository
